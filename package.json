@@ -21,7 +21,7 @@
   "scripts": {
     "build": "tsc",
     "lint": "eslint src/**/*.ts",
-    "package": "esbuild src/main.ts --bundle --platform=node --target=node24 --outfile=dist/index.js",
+    "package": "esbuild src/main.ts --bundle --platform=node --target=node24 --format=esm --outfile=dist/index.js",
     "test": "NODE_OPTIONS=--experimental-vm-modules jest",
     "all": "npm run build && npm run lint && npm run package && npm test"
   },
