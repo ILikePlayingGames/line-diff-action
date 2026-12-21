@@ -38,7 +38,7 @@
     "@types/node": "^26.6.12",
     "esbuild": "^0.28.2",
     "eslint": "^10.4.0",
-    "eslint-plugin-jest": "^29.17.5",
+    "eslint-plugin-jest": "^29.18.2",
     "jest": "^29.7.0",
     "ts-jest": "^29.4.15",
     "typescript": "^5.9.3",
